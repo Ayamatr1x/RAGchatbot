@@ -1,0 +1,11 @@
+langchain
+llama-index
+pinecone-client
+transformers
+sentence-transformers
+huggingface-hub
+pypdf
+pdfplumber
+numpy
+pandas
+tqdm
